@@ -33,10 +33,6 @@ This project faithfully recreates the authentic **Animalese** speech synthesis f
 * ♻️ **Unlimited Use**
   No limits on text length or usage. Completely **free**, forever.
 
-* 🌐 **Try it now**
-  Launch the live demo here:
-  [https://stavrosandres44.github.io/Animalese-TTS/](https://stavrosandres44.github.io/Animalese-TTS/)
-
 ## 🔧 How it Works
 
 1. The user types a sentence into the textbox.
